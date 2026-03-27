@@ -62,7 +62,7 @@ import * as SecureStore from 'expo-secure-store';
   47: ["EXPORT", "BITER", "STILL", "WEEKLY", "UPDATE", "EXPAND", "ABSORB", "REPAIR", "BOTTOM", "SHARK", "STEREO", "MAYOR", "SMOKE", "ALBUM", "DOLLAR", "SWEAR", "AWFUL", "DREAM", "FLOOR", "STEAM", "EVOLVE", "INDEX", "BULGE", "TURBAN", "CHEER", "PROUD", "CACTUS", "DODGE", "TISSUE", "BADGE", "MARCH", "KNEEL", "RESCUE", "AUTISM", "STRUCK"],
   48: ["CRUEL", "TIMBER", "LUCKY", "BURST", "AMPLE", "DOUGH", "REALM", "CLOSE", "REPLY", "CUSTOM", "REACH", "ABOVE", "CHEERS", "AROUND", "TUMOR", "STRIP", "MIRTH", "PLAGUE", "EXPERT", "CHANGE", "FABLE", "STAFF", "BONBON", "RALLY", "GRUEL", "ONLINE", "SADLY", "DIVER", "FORGE", "PRETTY", "APART", "SIXTY", "REIGN", "CHESS", "FIFTY", "TABLE"],
   49: ["BELOW", "ARTIST", "KOALA", "TRACE", "ROUND", "GIVEN", "SPACE", "FLAGON", "SERVE", "WINNER", "MIRTH", "FINGER", "DRIED", "LOVER", "DIRECT", "QUEUE", "LOGIC", "GRILL", "MERCY", "CANNON", "CRAZY", "ANYWAY", "INNER", "BASIS", "SPOON", "ANNEX", "REACH", "MAPLE", "GRANT", "MATCH", "PLAIN", "EVOLVE", "DECADE", "SCREEN", "GOBLIN", "AMBER"],
-  50: ["BUILD", "TRAIT", "VAULT", "PLUME", "BOLIDE", "OCEAN", "SURGE", "FACTOR", "CHOICE", "BUNDLE", "CHOOSE", "VIRUS", "SALAD", "ANNEX", "GIGGLE", "LEGEND", "STEAK", "LOCKET", "DESIGN", "RANCH", "DEFEND", "CRUSH", "REACH", "OUTLAW", "WHEEL", "VALUE", "CARVE", "REPAIR", "LUSTER", "SHOCK", "JIGSAW", "DRINK", "DOING", "IVORY", "CASTLE"],
+  50: ["STANDARDIZATION", "COMPREHENSIBLE", "SOPHISTICATION", "MANIFESTATIONS", "EXEMPLIFICATION", "COMMUNICATIONS", "PERSONIFICATION", "VULNERABILITIES", "UNDERESTIMATED", "JUSTIFICATIONS", "WORTHWHILENESS", "MISREPRESENTED", "UNQUESTIONABLE", "CHARACTERIZING", "INVESTIGATIONS", "ESTABLISHMENTS", "REPRESENTATIVES", "EXTRAORDINARILY", "CATEGORIZATION", "CASTLE"],
 };
 
  
@@ -317,7 +317,7 @@ const styles = StyleSheet.create({
   stats: { flexDirection: 'row', alignItems: 'center' },
   statText: { color: '#fff', marginLeft: 5, fontWeight: 'bold' },
   levelText: { fontSize: 24, color: '#fff', fontWeight: 'bold', marginBottom: 30 },
-  wordContainer: { flexDirection: 'row', marginBottom: 50 },
+  wordContainer: { flexDirection: 'row', marginBottom: 50, flexWrap: 'wrap', justifyContent: 'center', gap: 5 },
   box: { width: 50, height: 50, marginHorizontal: 5, borderWidth: 2, borderColor: '#fff', justifyContent: 'center', alignItems: 'center', borderRadius: 5 },
   boxText: { fontSize: 24, color: '#fff', fontWeight: 'bold' },
   lettersContainer: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center' },
